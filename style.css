@@ -1,0 +1,207 @@
+  body { font-family: Comic Sans MS, sans-serif; background: #f0f8ff; margin: 0; }
+    header { background: #ff6f61; color: white; text-align: center; padding: 1rem; }
+    nav { background: #333; padding: 0.5rem; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 2rem; }
+    h2 { color: #ff6f61; }
+    .card-container { display: flex; flex-wrap: wrap; gap: 20px; }
+    .card {
+      background: white; border-radius: 10px; padding: 15px; width: 220px;
+      text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: scale(1.05); }
+    .card i { font-size: 30px; color: #ff6f61; margin-bottom: 10px; }
+    .card h3 a { text-decoration: none; color: #333; }
+    .card p { font-size: 14px; color: #555; }
+    footer { background: #ff6f61; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+    .filters { text-align: center; margin: 1rem; }
+    .filters button { margin: 5px; padding: 10px; border: none; border-radius: 5px; cursor: pointer; }
+    .search { text-align: center; margin: 1rem; }
+    .search input { padding: 10px; width: 60%; border-radius: 5px; border: 1px solid #ccc; }
+
+    .dark-mode {
+  background: #121212;
+  color: #f0f0f0;
+}
+.dark-mode .card {
+  background: #1e1e1e;
+  color: #f0f0f0;
+}
+.dark-mode nav, .dark-mode .hamburger {
+  background: #222;
+}
+
+
+
+
+
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none; /* hidden by default */
+  background: #ff6f61;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+#backToTop:hover {
+  background: #e85c50;
+}
+
+header {
+  background: #ff6f61;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+}
+
+.header-controls {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+#darkModeToggle, .hamburger {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+#darkModeToggle:hover, .hamburger:hover {
+  background: #222;
+}
+
+.dark-mode {
+  background: #121212;
+  color: #f0f0f0;
+}
+.dark-mode .card {
+  background: #1e1e1e;
+  color: #f0f0f0;
+}
+.dark-mode nav, .dark-mode .hamburger, .dark-mode #darkModeToggle {
+  background: #222;
+}
+
+
+
+/* Default: desktop view */
+nav {
+  display: flex; /* your normal nav bar */
+  justify-content: center;
+  gap: 20px;
+}
+
+.hamburger, .mobile-nav {
+  display: none; /* hide hamburger + mobile menu by default */
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  nav {
+    display: none; /* hide desktop nav */
+  }
+  .hamburger {
+    display: block; /* show hamburger */
+    font-size: 24px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+  }
+  .mobile-nav {
+    display: none; /* stays hidden until toggled */
+    background: #444;
+    padding: 10px;
+  }
+  .mobile-nav a {
+    display: block;
+    color: white;
+    padding: 8px 0;
+    text-decoration: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .mobile-nav {
+    display: none; /* hidden until toggled */
+    background: #444;
+    padding: 10px;
+    text-align: center; /* centers text if only one link */
+  }
+
+  .mobile-nav a {
+    display: inline-block; /* keeps single link centered */
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+  }
+
+  /* Optional: if multiple links, stack them */
+  .mobile-nav.multiple a {
+    display: block;
+    text-align: left;
+  }
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centers cards horizontally */
+  gap: 20px;
+}
+
+/* Mobile view adjustments */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center; /* centers single card */
+  }
+  .card {
+    width: 90%; /* keeps card nicely sized */
+    margin: 10px 0;
+  }
+}
+
+
+.card:nth-child(1)  { background: #ffe0e0; color: #333; } /* soft pink */
+.card:nth-child(2)  { background: #e0f7fa; color: #333; } /* aqua blue */
+.card:nth-child(3)  { background: #fff9c4; color: #333; } /* pale yellow */
+.card:nth-child(4)  { background: #e1bee7; color: #333; } /* lavender */
+.card:nth-child(5)  { background: #c8e6c9; color: #333; } /* mint green */
+.card:nth-child(6)  { background: #d1c4e9; color: #333; } /* soft violet */
+.card:nth-child(7)  { background: #f8bbd0; color: #333; } /* light rose */
+.card:nth-child(8)  { background: #b3e5fc; color: #333; } /* sky blue */
+.card:nth-child(9)  { background: #ffe082; color: #333; } /* light amber */
+.card:nth-child(10) { background: #c5e1a5; color: #333; } /* light green */
+.card:nth-child(11) { background: #ffccbc; color: #333; } /* peach */
+.card:nth-child(12) { background: #dcedc8; color: #333; } /* lime pastel */
+.card:nth-child(13) { background: #f0f4c3; color: #333; } /* soft chartreuse */
+.card:nth-child(14) { background: #b2dfdb; color: #333; } /* teal pastel */
+.card:nth-child(15) { background: #f3e5f5; color: #333; } /* lilac */
+.card:nth-child(16) { background: #e6ee9c; color: #333; } /* lemon pastel */
+.card:nth-child(17) { background: #ffecb3; color: #333; } /* butter yellow */
+.card:nth-child(18) { background: #bbdefb; color: #333; } /* baby blue */
+.card:nth-child(19) { background: #ffcdd2; color: #333; } /* blush pink */
+.card:nth-child(20) { background: #d7ccc8; color: #333; } /* taupe pastel */
+
+
+.card {
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}

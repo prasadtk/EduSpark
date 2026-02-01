@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Safe Activity Hub</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css"> <!-- External CSS -->
+
+  
+
+</head>
+<body>
+
+<header>
+  <h1>Kids Safe Activity Hub</h1>
+  <p>Fun, Free & Safe Websites for Kids</p>
+  <div class="header-controls">
+    <button id="darkModeToggle" onclick="toggleDarkMode()">🌙</button>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </div>
+</header>
+
+<!-- Desktop Navigation -->
+<nav>
+  <a href="#games">Games</a>
+  <a href="#reading">Reading</a>
+  <a href="#science">Science</a>
+  <a href="#creativity">Creativity</a>
+  <a href="#global">Global Learning</a>
+  <a href="#puzzles">Puzzles</a>
+  <a href="#resources">Extra Resources</a>
+  <a href="#more-resources">More Resources</a>
+  <a href="#field-trips">Field Trips</a>
+  <a href="#site-of-day">Site of the Day</a>
+</nav>
+
+<!-- Mobile Controls -->
+<div class="header-controls">
+    <button id="darkModeToggle" onclick="toggleDarkMode()">🌙</button>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</div>
+
+<!-- Mobile Navigation -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#games">Games</a>
+  <a href="#reading">Reading</a>
+  <a href="#science">Science</a>
+  <a href="#creativity">Creativity</a>
+  <a href="#global">Global Learning</a>
+  <a href="#puzzles">Puzzles</a>
+  <a href="#resources">Extra Resources</a>
+  <a href="#more-resources">More Resources</a>
+  <a href="#field-trips">Field Trips</a>
+  <a href="#site-of-day">Site of the Day</a>
+</div>
+
+
+
+
+<div class="filters">
+  <button onclick="filterAge('all')">All Ages</button>
+  <button onclick="filterAge('preschool')">Preschool</button>
+  <button onclick="filterAge('elementary')">Elementary</button>
+  <button onclick="filterAge('middle')">Middle School</button>
+</div>
+
+  <div class="search">
+    <input type="text" id="searchBox" placeholder="Search sites..." onkeyup="searchSites()">
+  </div>
+
+  <!-- Games -->
+  <section id="games" class="preschool elementary middle">
+    <h2>🎮 Games</h2>
+    <div class="card-container">
+      <div class="card"><i class="fa-solid fa-gamepad"></i><h3><a href="https://www.abcya.com" target="_blank">ABCya</a></h3><p>Curriculum-based games for Pre-K to Grade 6.</p></div>
+      <div class="card"><i class="fa-solid fa-puzzle-piece"></i><h3><a href="https://www.funbrain.com" target="_blank">Funbrain</a></h3><p>Math and reading games plus comics.</p></div>
+      <div class="card"><i class="fa-solid fa-calculator"></i><h3><a href="https://www.coolmath4kids.com" target="_blank">CoolMath4Kids</a></h3><p>Math puzzles and brain teasers.</p></div>
+      <div class="card"><i class="fa-solid fa-graduation-cap"></i><h3><a href="https://www.turtlediary.com" target="_blank">Turtle Diary</a></h3><p>Interactive learning games for K–5.</p></div>
+      <div class="card"><i class="fa-solid fa-shapes"></i><h3><a href="https://www.mathplayground.com" target="_blank">Math Playground</a></h3><p>Logic puzzles and problem-solving.</p></div>
+    </div>
+  </section>
+
+  <!-- Reading -->
+  <section id="reading" class="preschool elementary">
+    <h2>📚 Reading</h2>
+    <div class="card-container">
+      <div class="card"><i class="fa-solid fa-book"></i><h3><a href="https://www.starfall.com" target="_blank">Starfall</a></h3><p>Phonics, stories, and songs for early readers.</p></div>
+      <div class="card"><i class="fa-solid fa-book-open"></i><h3><a href="https://www.storylineonline.net" target="_blank">Storyline Online</a></h3><p>Books read aloud by actors.</p></div>
+      <div class="card"><i class="fa-solid fa-graduation-cap"></i><h3><a href="https://www.oxfordowl.co.uk" target="_blank">Oxford Owl</a></h3><p>Free eBooks and literacy activities.</p></div>
+      <div class="card"><i class="fa-solid fa-bookmark"></i><h3><a href="https://www.getepic.com" target="_blank">Epic!</a></h3><p>Digital library with thousands of children’s books.</p></div>
+    </div>
+  </section>
+
+  <!-- Science -->
+  <section id="science" class="elementary middle">
+    <h2>🔬 Science</h2>
+    <div class="card-container">
+      <div class="card"><i class="fa-solid fa-earth-americas"></i><h3><a href="https://kids.nationalgeographic.com" target="_blank">NatGeo Kids</a></h3><p>Videos, quizzes, and fun facts about animals.</p></div>
+      <div class="card"><i class="fa-solid fa-rocket"></i><h3><a href="https://www.nasa.gov/kidsclub" target="_blank">NASA Kids’ Club</a></h3><p>Space-themed games and missions.</p></div>
+      <div class="card"><i class="fa-solid fa-flask"></i><h3><a href="https://sciencebob.com" target="_blank">Science Bob</a></h3><p>Experiments and science fair ideas.</p></div>
+      <div class="card"><i class="fa-solid fa-lightbulb"></i><h3><a href="https://www.exploratorium.edu/tinkering" target="_blank">Exploratorium</a></h3><p>Hands-on science and engineering projects.</p></div>
+    </div>
+  </section>
+
+  <!-- Creativity -->
+  <section id="creativity" class="preschool elementary">
+    <h2>🎨 Creativity</h2>
+    <div class="card-container">
+      <div class="card"><i class="fa-solid fa-tv"></i><h3><a href="https://pbskids.org" target="_blank">PBS Kids</a></h3><p>Games and videos with PBS characters.</p></div>
+      <div class="card"><i class="fa-solid fa-paintbrush"></i><h3><a href="https://www.crayola.com" target="_blank">Crayola</a></h3><p>Coloring pages and art activities.</p></div>
+      <div class="card"><i class="fa-solid fa-child"></i><h3><a href="https://www.nickjr.com" target="_blank">Nick Jr.</a></h3><p>Creative play with familiar cartoon characters.</p></div>
+      <div class="card"><i class="fa-solid fa-palette"></i><h3><a href="https://toytheater.com" target="_blank">Toy Theater</a></h3><p>Online art tools, puzzles, and educational games.</p></div>
+      <div class="card"><i class="fa-solid fa-pencil"></i><h3><a href="https://www.drawastickman.com" target="_blank">Draw a Stickman</a></h3><p>Interactive drawing adventure game.</p></div>
+      <div class="card"><i class="fa-solid fa-puzzle-piece"></i><h3><a href="https://www.sesamestreet.org/games" target="_blank">Sesame Street Games</a></h3><p>Fun games with Sesame Street characters.</p></div>
+      <div class="card"><i class="fa-solid fa-dog"></i><h3><a href="https://www.switchzoo.com" target="_blank">Switch Zoo</a></h3><p>Create new animals and learn about wildlife.</p></div>
+    </div>
+  </section>
+
+  <!-- Global Learning -->
+  <section id="global" class="elementary middle">
+    <h2>🌍 Global Learning</h2>
+    <div class="card-container">
+      <div class="card"><i class="fa-solid fa-globe"></i><h3><a href="https://www.bbc.co.uk/bitesize" target="_blank">BBC Bitesize</a></h3><p>Free lessons and activities across subjects.</p></div>
+      <div class="card"><i class="fa-solid fa-language"></i><h3><a href="https://www.duolingo.com" target="_blank">Duolingo</a></h3><p>Learn new languages in a fun, gamified way.</p></div>
+      <div class="card"><i class="fa-solid fa-book"></i><h3><a href="https://www.dkfindout.com" target="_blank">DK Find Out!</a></h3><p>Interactive encyclopedia for kids.</p></div>
+      <div class="card"><i class="fa-solid fa-landmark"></i><h3><a href="https://www.kidsdiscover.com" target="_blank">Kids Discover</a></h3><p>Articles on history, geography, and culture.</p></div>
+      <div class="card"><i class="fa-solid fa-newspaper"></i><h3><a href="https://www.timeforkids.com" target="_blank">Time for Kids</a></h3><p>News explained in kid-friendly language.</p></div>
+      <div class="card"><i class="fa-solid fa-school"></i><h3><a href="https://www.scholastic.com/kids" target="_blank">Scholastic Kids</a></h3><p>Books, games, and learning resources.</p></div>
+    </div>
+  </section>
+
+  <!-- Puzzles & Logic -->
+  <section id="puzzles" class="elementary middle">
+    <h2>🧩 Puzzles & Logic</h2>
+    <div class="card-container">
+      <div class="card"><i class="fa-solid fa-brain"></i><h3><a href="https://www.khanacademy.org/kids" target="_blank">Khan Academy Kids</a></h3><p>Free app with math, reading, and problem-solving.</p></div>
+      <div class="card"><i class="fa-solid fa-dice"></i><h3><a href="https://www.prodigygame.com" target="_blank">Prodigy Math Game</a></h3><p>Adventure-based math practice game.</p></div>
+      <div class="card"><i class="fa-solid fa-film"></i><h3><a href="https://jr.brainpop.com" target="_blank">BrainPOP Jr.</a></h3><p>Animated educational videos with quizzes.</p></div>
+      <div class="card"><i class="fa-solid fa-puzzle-piece"></i><h3><a href="https://www.puzzlebaron.com" target="_blank">Puzzle Baron</a></h3><p>Logic puzzles designed for kids.</p></div>
+      <div class="card"><i class="fa-solid fa-table-cells"></i><h3><a href="https://www.sudoku-online.org/kids" target="_blank">Sudoku Kids</a></h3><p>Kid-friendly Sudoku puzzles.</p></div>
+      <div class="card"><i class="fa-solid fa-gamepad"></i><h3><a href="https://www.coolmathgames.com" target="_blank">CoolMath Games</a></h3><p>Fun math and logic games for all ages.</p></div>
+    </div>
+  </section>
+
+
+  <!-- Extra Resources -->
+  <section id="resources" class="preschool elementary middle">
+    <h2>📦 Extra Resources</h2>
+    <div class="card-container">
+      <!-- Podcasts -->
+      <div class="card"><i class="fa-solid fa-headphones"></i>
+        <h3><a href="https://www.brainson.org" target="_blank">Brains On!</a></h3>
+        <p>Science podcast for curious kids.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-podcast"></i>
+        <h3><a href="https://www.npr.org/wow-in-the-world" target="_blank">Wow in the World</a></h3>
+        <p>NPR’s kid-friendly science and discovery podcast.</p>
+      </div>
+
+      <!-- Videos -->
+      <div class="card"><i class="fa-solid fa-video"></i>
+        <h3><a href="https://www.youtube.com/user/TEDEducation" target="_blank">TED-Ed</a></h3>
+        <p>Animated lessons on science, history, and creativity.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-film"></i>
+        <h3><a href="https://www.youtube.com/user/crashcoursekids" target="_blank">Crash Course Kids</a></h3>
+        <p>Fun YouTube series explaining science concepts.</p>
+      </div>
+
+      <!-- Printables -->
+      <div class="card"><i class="fa-solid fa-print"></i>
+        <h3><a href="https://www.education.com/worksheets" target="_blank">Education.com</a></h3>
+        <p>Free worksheets and printable activities.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-paintbrush"></i>
+        <h3><a href="https://www.supercoloring.com" target="_blank">Super Coloring</a></h3>
+        <p>Coloring pages for all ages.</p>
+      </div>
+
+      <!-- Apps -->
+      <div class="card"><i class="fa-solid fa-mobile-screen"></i>
+        <h3><a href="https://learn.khanacademy.org/khan-academy-kids/" target="_blank">Khan Academy Kids</a></h3>
+        <p>Free app with math, reading, and problem-solving.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-code"></i>
+        <h3><a href="https://www.scratchjr.org" target="_blank">Scratch Jr.</a></h3>
+        <p>Learn coding basics through fun projects.</p>
+      </div>
+
+      <!-- DIY Experiments -->
+      <div class="card"><i class="fa-solid fa-flask"></i>
+        <h3><a href="https://www.sciencesparks.com" target="_blank">Science Sparks</a></h3>
+        <p>Simple experiments kids can do at home.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-lightbulb"></i>
+        <h3><a href="https://www.stevespanglerscience.com" target="_blank">Steve Spangler Science</a></h3>
+        <p>Fun experiments with everyday materials.</p>
+      </div>
+
+      <!-- Parent Guides -->
+      <div class="card"><i class="fa-solid fa-user-shield"></i>
+        <h3><a href="https://www.commonsensemedia.org" target="_blank">Common Sense Media</a></h3>
+        <p>Reviews of apps, games, and shows for safety.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-users"></i>
+        <h3><a href="https://www.readingrockets.org" target="_blank">Reading Rockets</a></h3>
+        <p>Literacy resources for parents and teachers.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- More Resources -->
+  <section id="more-resources" class="preschool elementary middle">
+    <h2>✨ More Resources</h2>
+    <div class="card-container">
+      <!-- Music & Arts -->
+      <div class="card"><i class="fa-solid fa-music"></i>
+        <h3><a href="https://www.classicsforkids.com" target="_blank">Classics for Kids</a></h3>
+        <p>Learn about classical music and composers.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-guitar"></i>
+        <h3><a href="https://musiclab.chromeexperiments.com" target="_blank">Chrome Music Lab</a></h3>
+        <p>Interactive experiments to explore sound and rhythm.</p>
+      </div>
+
+      <!-- Physical & Wellness -->
+      <div class="card"><i class="fa-solid fa-running"></i>
+        <h3><a href="https://www.gonoodle.com" target="_blank">GoNoodle</a></h3>
+        <p>Movement and mindfulness videos for kids.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-child"></i>
+        <h3><a href="https://www.cosmickids.com" target="_blank">Cosmic Kids Yoga</a></h3>
+        <p>Fun yoga routines with storytelling.</p>
+      </div>
+
+      <!-- Coding & Tech -->
+      <div class="card"><i class="fa-solid fa-code"></i>
+        <h3><a href="https://code.org" target="_blank">Code.org</a></h3>
+        <p>Free coding lessons and games for kids.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-laptop-code"></i>
+        <h3><a href="https://blockly.games" target="_blank">Blockly Games</a></h3>
+        <p>Google’s coding games for beginners.</p>
+      </div>
+
+      <!-- History & Culture -->
+      <div class="card"><i class="fa-solid fa-landmark"></i>
+        <h3><a href="https://www.si.edu/kids" target="_blank">Smithsonian Kids</a></h3>
+        <p>Explore history, art, and culture interactively.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-book"></i>
+        <h3><a href="https://www.ducksters.com/history" target="_blank">Ducksters History</a></h3>
+        <p>Kid-friendly articles on history and biographies.</p>
+      </div>
+
+      <!-- Brain Training -->
+      <div class="card"><i class="fa-solid fa-chess"></i>
+        <h3><a href="https://www.chesskid.com" target="_blank">ChessKid</a></h3>
+        <p>Safe platform to learn and play chess.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-brain"></i>
+        <h3><a href="https://www.lumosity.com" target="_blank">Lumosity Kids</a></h3>
+        <p>Brain training puzzles and games.</p>
+      </div>
+
+      <!-- Safety & Digital Citizenship -->
+      <div class="card"><i class="fa-solid fa-shield-halved"></i>
+        <h3><a href="https://www.netsmartzkids.org" target="_blank">NetSmartz Kids</a></h3>
+        <p>Learn online safety through games and videos.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-lock"></i>
+        <h3><a href="https://beinternetawesome.withgoogle.com" target="_blank">Be Internet Awesome</a></h3>
+        <p>Interactive lessons on safe internet use.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Virtual Field Trips -->
+  <section id="field-trips" class="elementary middle">
+    <h2>🚌 Virtual Field Trips</h2>
+    <div class="card-container">
+      <div class="card"><i class="fa-solid fa-paw"></i>
+        <h3><a href="https://kids.sandiegozoo.org" target="_blank">San Diego Zoo Kids</a></h3>
+        <p>Live cams, animal facts, and games from the zoo.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-fish"></i>
+        <h3><a href="https://www.montereybayaquarium.org/animals/live-cams" target="_blank">Monterey Bay Aquarium</a></h3>
+        <p>Watch sea otters, jellyfish, and sharks live.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-landmark"></i>
+        <h3><a href="https://naturalhistory.si.edu/visit/virtual-tour" target="_blank">Smithsonian Museum</a></h3>
+        <p>Virtual tours of exhibits in history and science.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-tree"></i>
+        <h3><a href="https://www.nature.org/en-us/get-involved/how-to-help/virtual-field-trips/" target="_blank">Nature Conservancy</a></h3>
+        <p>Explore forests, oceans, and conservation projects.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-archway"></i>
+        <h3><a href="https://www.louvre.fr/en/online-tours" target="_blank">Louvre Museum</a></h3>
+        <p>Walk through the Louvre’s galleries online.</p>
+      </div>
+      <div class="card"><i class="fa-solid fa-globe"></i>
+        <h3><a href="https://artsandculture.google.com/partner" target="_blank">Google Arts & Culture</a></h3>
+        <p>Virtual tours of museums and landmarks worldwide.</p>
+      </div>
+    </div>
+  </section>
+  <!-- Site of the Day -->
+  <section id="site-of-day" class="preschool elementary middle">
+    <h2>⭐ Site of the Day</h2>
+    <div class="card-container">
+      <div class="card" id="daily-site">
+        <i class="fa-solid fa-star"></i>
+        <h3><a href="https://www.starfall.com" target="_blank">Starfall</a></h3>
+        <p>Phonics, stories, and songs for early readers.</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Array of spotlight sites
+    const spotlightSites = [
+      { name: "Starfall", url: "https://www.starfall.com", icon: "fa-book", desc: "Phonics, stories, and songs for early readers." },
+      { name: "NASA Kids’ Club", url: "https://www.nasa.gov/kidsclub", icon: "fa-rocket", desc: "Space-themed games and missions." },
+      { name: "San Diego Zoo Kids", url: "https://kids.sandiegozoo.org", icon: "fa-paw", desc: "Live cams, animal facts, and games." },
+      { name: "Chrome Music Lab", url: "https://musiclab.chromeexperiments.com", icon: "fa-music", desc: "Interactive experiments to explore sound and rhythm." },
+      { name: "CoolMath4Kids", url: "https://www.coolmath4kids.com", icon: "fa-calculator", desc: "Math puzzles and brain teasers." }
+    ];
+
+    // Pick a site based on the day
+    const today = new Date().getDay(); // 0 = Sunday, 6 = Saturday
+    const site = spotlightSites[today % spotlightSites.length];
+
+    // Update the spotlight card
+    document.getElementById("daily-site").innerHTML = `
+      <i class="fa-solid ${site.icon}"></i>
+      <h3><a href="${site.url}" target="_blank">${site.name}</a></h3>
+      <p>${site.desc}</p>
+    `;
+  </script>
+
+<button id="backToTop" onclick="scrollToTop()">⬆ Back to Top</button>
+
+
+  <footer>
+    <p>© 2026 Kids Safe Activity Hub | Built for fun & learning</p>
+  </footer>
+
+  <script src="script.js"></script> <!-- External JS -->
+</body>
+</html>

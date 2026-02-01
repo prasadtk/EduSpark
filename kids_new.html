@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Safe Activity Hub</title>
+  <style>
+    body { font-family: Comic Sans MS, sans-serif; background: #f0f8ff; margin: 0; }
+    header { background: #ff6f61; color: white; text-align: center; padding: 1rem; }
+    nav { background: #333; padding: 0.5rem; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 2rem; }
+    h2 { color: #ff6f61; }
+    ul { list-style-type: none; padding: 0; }
+    li { background: white; margin: 10px 0; padding: 10px; border-radius: 8px;
+         box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    li a { color: #333; font-weight: bold; text-decoration: none; }
+    footer { background: #ff6f61; color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+    .filters { text-align: center; margin: 1rem; }
+    .filters button { margin: 5px; padding: 10px; border: none; border-radius: 5px; cursor: pointer; }
+    .search { text-align: center; margin: 1rem; }
+    .search input { padding: 10px; width: 60%; border-radius: 5px; border: 1px solid #ccc; }
+  </style>
+  <script>
+    function filterAge(age) {
+      const sections = document.querySelectorAll("section");
+      sections.forEach(sec => {
+        if(sec.classList.contains(age) || age==="all") {
+          sec.style.display = "block";
+        } else {
+          sec.style.display = "none";
+        }
+      });
+    }
+    function searchSites() {
+      let input = document.getElementById("searchBox").value.toLowerCase();
+      let links = document.querySelectorAll("li");
+      links.forEach(link => {
+        if(link.innerText.toLowerCase().includes(input)) {
+          link.style.display = "block";
+        } else {
+          link.style.display = "none";
+        }
+      });
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Kids Safe Activity Hub</h1>
+    <p>Fun, Free & Safe Websites for Kids</p>
+  </header>
+
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#reading">Reading</a>
+    <a href="#science">Science</a>
+    <a href="#creativity">Creativity</a>
+    <a href="#global">Global Learning</a>
+    <a href="#puzzles">Puzzles</a>
+  </nav>
+
+  <div class="filters">
+    <button onclick="filterAge('all')">All Ages</button>
+    <button onclick="filterAge('preschool')">Preschool</button>
+    <button onclick="filterAge('elementary')">Elementary</button>
+    <button onclick="filterAge('middle')">Middle School</button>
+  </div>
+
+  <div class="search">
+    <input type="text" id="searchBox" placeholder="Search sites..." onkeyup="searchSites()">
+  </div>
+
+  <section id="games" class="preschool elementary middle">
+    <h2>🎮 Games</h2>
+    <ul>
+      <li><a href="https://www.abcya.com" target="_blank">ABCya</a></li>
+      <li><a href="https://www.funbrain.com" target="_blank">Funbrain</a></li>
+      <li><a href="https://www.coolmath4kids.com" target="_blank">CoolMath4Kids</a></li>
+      <li><a href="https://www.turtlediary.com" target="_blank">Turtle Diary</a></li>
+      <li><a href="https://www.mathplayground.com" target="_blank">Math Playground</a></li>
+      <li><a href="https://www.primarygames.com" target="_blank">Primary Games</a></li>
+      <li><a href="https://www.arcademics.com" target="_blank">Arcademics</a></li>
+    </ul>
+  </section>
+
+  <section id="reading" class="preschool elementary">
+    <h2>📚 Reading</h2>
+    <ul>
+      <li><a href="https://www.starfall.com" target="_blank">Starfall</a></li>
+      <li><a href="https://www.storylineonline.net" target="_blank">Storyline Online</a></li>
+      <li><a href="https://www.oxfordowl.co.uk" target="_blank">Oxford Owl</a></li>
+      <li><a href="https://www.getepic.com" target="_blank">Epic! (Free tier)</a></li>
+      <li><a href="http://en.childrenslibrary.org" target="_blank">ICDL</a></li>
+      <li><a href="https://www.readingbear.org" target="_blank">Reading Bear</a></li>
+      <li><a href="https://www.freekidsbooks.org" target="_blank">Free Kids Books</a></li>
+    </ul>
+  </section>
+
+  <section id="science" class="elementary middle">
+    <h2>🔬 Science</h2>
+    <ul>
+      <li><a href="https://kids.nationalgeographic.com" target="_blank">National Geographic Kids</a></li>
+      <li><a href="https://www.nasa.gov/kidsclub" target="_blank">NASA Kids’ Club</a></li>
+      <li><a href="https://sciencebob.com" target="_blank">Science Bob</a></li>
+      <li><a href="https://www.exploratorium.edu/tinkering" target="_blank">Exploratorium Tinkering Studio</a></li>
+      <li><a href="https://kids.howstuffworks.com" target="_blank">HowStuffWorks Kids</a></li>
+      <li><a href="https://www.sciencekids.co.nz" target="_blank">Science Kids</a></li>
+      <li><a href="https://www.brainpop.com/science" target="_blank">BrainPOP Science</a></li>
+    </ul>
+  </section>
+
+  <section id="creativity" class="preschool elementary">
+    <h2>🎨 Creativity</h2>
+    <ul>
+      <li><a href="https://pbskids.org" target="_blank">PBS Kids</a></li>
+      <li><a href="https://www.crayola.com" target="_blank">Crayola Kids’ Playzone</a></li>
+      <li><a href="https://www.nickjr.com" target="_blank">Nick Jr. Free Games</a></li>
+      <li><a href="https://toytheater.com" target="_blank">Toy Theater</a></li>
+      <li><a href="https://www.drawastickman.com" target="_blank">Draw a Stickman</a></li>
+      <li><a href="https://www.sesamestreet.org/games" target="_blank">Sesame Street Games</a></li>
+      <li><a href="https://www.switchzoo.com" target="_blank">Switch Zoo (Animal Creativity)</a></li>
+    </ul>
+  </section>
+
+  <section id="global" class="elementary middle">
+    <h2>🌍 Global Learning</h2>
+    <ul>
+      <li><a href="https://www.bbc.co.uk/bitesize" target="_blank">BBC Bitesize</a></li>
+      <li><a href="https://www.duolingo.com" target="_blank">Duolingo</a></li>
+      <li><a href="https://www.dkfindout.com" target="_blank">DK Find Out!</a></li>
+      <li><a href="https://www.kidsdiscover.com" target="_blank">Kids Discover Online</a></li>
+      <li><a href="https://www.timeforkids.com" target="_blank">Time for Kids</a></li>
+      <li><a href="https://www.scholastic.com/kids" target="_blank">Scholastic Kids</a></li>
+      <li><a href="https://www.peacecorps.gov/educators/resources" target="_blank">Peace Corps Kids Resources</a></li>
+    </ul>
+  </section>
+
+    <section id="puzzles" class="elementary middle">
+    <h2>🧩 Puzzles & Logic</h2>
+    <ul>
+      <li><a href="https://www.khanacademy.org/kids" target="_blank">Khan Academy Kids</a></li>
+      <li><a href="https://www.prodigygame.com" target="_blank">Prodigy Math Game</a></li>
+      <li><a href="https://jr.brainpop.com" target="_blank">BrainPOP Jr.</a></li>
+      <li><a href="https://www.puzzlebaron.com" target="_blank">Puzzle Baron Logic Puzzles</a></li>
+      <li><a href="https://www.sudoku-online.org/kids" target="_blank">Sudoku Kids</a></li>
+      <li><a href="https://www.coolmathgames.com" target="_blank">CoolMath Games</a></li>
+      <li><a href="https://www.logicgamesonline.com" target="_blank">Logic Games Online</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2026 Kids Safe Activity Hub | Built for fun & learning</p>
+  </footer>
+</body>
+</html>
+
